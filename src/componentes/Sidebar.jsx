@@ -1,24 +1,22 @@
-import { opcionesMenu } from "../data/menu.js"
+import { NavLink } from 'react-router'
+import { opcionesMenu } from '../data/menu'
 
-
-function Sidebar({ usuario }) {
+function Sidebar() {
   return (
-    <aside className='sidebar'>
-      <h4 className='sidebar-subtitulo'>Hola, {usuario.nombre}</h4>
-      <h3 className='sidebar-titulo'>Menú</h3>
-      <nav aria-label='Menú lateral'>
-        <ul className='sidebar-menu'>
-          {opcionesMenu.map((opcion)=>(
+    <aside className="sidebar">
+      <h3 className="sidebar-titulo">Menú</h3>
+      <nav>
+        <ul className="sidebar-menu">
+          {opcionesMenu.map((opcion) => (
             <li key={opcion.id}>
-              <a href={opcion.url}>
-                {opcion.icono}{opcion.texto}
-              </a>
+              <NavLink to={opcion.url}>
+                {opcion.icono} {opcion.texto}
+              </NavLink>
             </li>
           ))}
         </ul>
       </nav>
-
-      <p className='sidebar-pie'>3312943 - ADSO</p>
+      <p className="sidebar-pie">{opcionesMenu.length} opciones · Ficha ADSO</p>
     </aside>
   )
 }

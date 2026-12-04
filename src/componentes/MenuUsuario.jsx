@@ -1,3 +1,4 @@
+import { Link } from "react-router"
 function MenuUsuario({usuario}) {
   return (
     <div className='menu-usuario'>
@@ -13,12 +14,11 @@ function MenuUsuario({usuario}) {
         <span className='flecha'>⬇️</span>
       </button>
 
-      <ul className='menu-desplegable'>
-        <li><a href='#'>📧 mi correo </a></li>
-        <li><a href='#'>🙎 Mi perfil</a></li>
-        <li><a href='#'>⚙️ Configuración</a></li>
-        <li className='separador'></li>
-        <li><a href='#' className='cerrar-sesion'>🚪 Cerrar sesión</a></li>
+      <ul className="menu-desplegable">
+        <li><Link to="/perfil">👤 Mi perfil</Link></li>
+        <li><Link to="/configuracion">⚙️ Configuración</Link></li>
+        <li className="separador"></li>
+        <li><Link to="/" className="cerrar-sesion">🚪 Cerrar sesión</Link></li>
       </ul>
     </div>
   )

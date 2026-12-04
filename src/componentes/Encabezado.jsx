@@ -1,14 +1,14 @@
-import MenuUsuario from "./MenuUsuario"
+import { Link } from 'react-router'
+import MenuUsuario from './MenuUsuario'
 
-function Encabezado({usuario}) {
+function Encabezado({ usuario }) {
   return (
     <header className="encabezado">
-      <div className="encabezado-marca">
+      <Link to="/" className="encabezado-marca">
         <span className="encabezado-logo">⚛️</span>
-        <h1> Dashboard </h1>
-      </div>
-
-      <MenuUsuario usuario={usuario}/>
+        <h1>Mi Dashboard</h1>
+      </Link>
+      <MenuUsuario usuario={usuario} />
     </header>
   )
 }

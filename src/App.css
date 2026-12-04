@@ -10,6 +10,12 @@
   --radio: 14px;
 }
 
+.layout {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
 * {
   margin: 0;
   padding: 0;
@@ -70,6 +76,7 @@ body {
 .contenido {
   padding: 2rem;
   margin-left: 260px;
+  flex: 1;
 }
 
 .contenido h2 {
@@ -81,6 +88,13 @@ body {
 /* ========================================
    TARJETA
 ======================================== */
+.tarjetas {
+  display: flex;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+  margin-top: 1rem;
+}
+
 .tarjeta,
 .Tarjeta {
   background-color: var(--blanco);
@@ -493,3 +507,37 @@ body {
   }
 }
 
+/* ===== Opción activa del Sidebar (la agrega NavLink) ===== */
+.sidebar-menu a.active {
+  background-color: white;
+  color: #1f3864;
+  font-weight: bold;
+}
+
+/* ===== Estilo base de las páginas ===== */
+.pagina {
+  background-color: white;
+  border-radius: 8px;
+  padding: 2rem;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  border-top: 4px solid #2e75b6;
+}
+
+.pagina h2 {
+  margin-top: 0;
+  color: #1f3864;
+}
+
+.pagina-error {
+  border-top-color: #c0392b;
+}
+
+.pagina-error h2 {
+  color: #c0392b;
+}
+
+/* ===== Logo del encabezado como enlace ===== */
+.encabezado-marca {
+  color: white;
+  text-decoration: none;
+}
